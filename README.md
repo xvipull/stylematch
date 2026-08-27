@@ -2,7 +2,7 @@
 
 StyleMatch is a visual product discovery experience. Upload a product image to find visually similar pieces from a catalog.
 
-**Live demo:** https://stylematch-kzbu6owa6-rio-4c43.vercel.app
+**Live demo:** https://stylematch-rio-4c43.vercel.app
 
 ## What it does
 
