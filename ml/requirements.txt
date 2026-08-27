@@ -4,3 +4,4 @@ open-clip-torch>=2.26
 torch>=2.3
 pillow>=10.0
 numpy>=1.26
+python-multipart>=0.0.9
